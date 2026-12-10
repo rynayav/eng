@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Англійська через історії | Іра Яворська</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* КОЛЬОРИ: камінь і фіолетова мушля */
+:root{color-scheme:light;--sky:#a7a2b3;--paper:#fcf8ff;--ink:#2b1646;--accent:#b01fd0;--teal:#6a22c4;--butter:#dca6ff;--star:#e9e6f0;--line:#8a45c9;--key:#2b1646;--pearl:#ffd6ee;--grain:#6d677c}
+@media (prefers-color-scheme:dark){
+  :root{color-scheme:dark;--sky:#34313d;--paper:#2a1c42;--ink:#f8efff;--accent:#ee7dff;--teal:#c9a0ff;--butter:#d596ff;--star:#6f6a80;--line:#a45ee8;--pearl:#6b2f78;--grain:#17151d}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background-color:var(--sky);
+  background-image:
+    radial-gradient(var(--star) 2px,transparent 3px),
+    radial-gradient(var(--grain) 1.5px,transparent 2.5px),
+    radial-gradient(var(--star) 1px,transparent 2px);
+  background-size:47px 53px,31px 29px,19px 23px;
+  color:var(--ink);
+  font:500 17px/1.65 "IBM Plex Mono","Courier New",monospace;
+  padding:28px 14px;
+}
+main{
+  max-width:660px;margin:0 auto;background:var(--paper);
+  border:6px ridge var(--line);
+  box-shadow:8px 8px 0 rgba(0,0,0,.2);
+}
+header{position:relative;text-align:center;padding:56px 24px 40px}
+h1,h2,.phone{font-family:"IBM Plex Mono","Courier New",monospace;font-weight:700}
+h1{
+  font-size:clamp(1.9rem,8vw,3.1rem);line-height:1.1;
+  text-shadow:3px 3px 0 var(--butter),6px 6px 0 var(--accent);
+}
+.spark{
+  position:absolute;color:var(--accent);font-size:1.6rem;line-height:1;
+  animation:twinkle 2.4s steps(3) infinite;
+}
+.s1{top:20px;left:9%}
+.s2{top:34px;right:8%;color:var(--teal);font-size:2.2rem;animation-delay:.8s}
+.s3{bottom:12px;left:18%;color:var(--teal);animation-delay:1.4s}
+.s4{bottom:20px;right:17%;font-size:1.1rem;animation-delay:.4s}
+@keyframes twinkle{50%{opacity:.25;transform:scale(.7)}}
+@media (prefers-reduced-motion:reduce){.spark{animation:none}}
+section{padding:28px clamp(20px,6vw,48px);border-top:4px dotted var(--line)}
+h2{font-size:1.7rem;color:var(--teal);margin-bottom:12px;line-height:1.2}
+ul{list-style:none}
+li{position:relative;padding-left:30px;margin:10px 0}
+li::before{content:"✦";position:absolute;left:0;color:var(--accent)}
+.quests li{font-size:1.15rem}
+.signup{text-align:center}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+a:focus-visible{outline:3px dashed var(--accent);outline-offset:3px}
+
+/* фактура паперу */
+main{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .35 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* клавіші */
+.key,.btn{
+  display:inline-block;border:1px solid #6f4f96;border-radius:10px;
+  color:var(--key);text-decoration:none;font-weight:700;
+  background:
+    repeating-linear-gradient(45deg,rgba(95,45,150,.07) 0 1px,transparent 1px 4px),
+    linear-gradient(#ffffff,#eadcfa);
+  box-shadow:inset 0 2px 0 #fff,inset 0 -3px 6px rgba(95,45,150,.25),0 6px 0 #8660b3,0 10px 10px rgba(20,20,60,.3);
+  transition:transform .08s,box-shadow .08s;
+}
+.phone{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 8px;margin:10px 0 30px;text-decoration:none}
+.key{padding:10px 11px;font-size:clamp(1.35rem,5.5vw,1.9rem);line-height:1.2}
+.btn{padding:12px 20px;background-color:var(--butter);background-image:repeating-linear-gradient(45deg,rgba(80,30,140,.09) 0 1px,transparent 1px 4px),linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,0))}
+.buttons{gap:18px}
+.phone:hover .key,.btn:hover{filter:brightness(1.05)}
+.phone:active .key,.btn:active{
+  transform:translateY(5px);
+  box-shadow:inset 0 2px 5px rgba(95,45,150,.35),0 1px 0 #8660b3;
+}
+@media (prefers-reduced-motion:reduce){.key,.btn{transition:none}}
+
+/* фото */
+.photo{
+  width:230px;height:260px;margin:6px auto 20px;display:flex;align-items:flex-end;justify-content:center;
+  background:radial-gradient(circle at 50% 58%,var(--butter) 0 108px,transparent 109px);
+}
+.photo img{
+  max-width:100%;max-height:100%;
+  filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 6px 6px rgba(0,0,0,.3));
+}
+.photo.empty{align-items:center;color:var(--key);font-weight:700;text-align:center}
+header{background:radial-gradient(120% 130% at 50% 115%,var(--butter) 0 8%,var(--pearl) 32%,transparent 70%)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="spark s1" aria-hidden="true">✦</span>
+    <span class="spark s2" aria-hidden="true">✧</span>
+    <span class="spark s3" aria-hidden="true">✧</span>
+    <span class="spark s4" aria-hidden="true">✦</span>
+    <h1>Англійська через історії</h1>
+  </header>
+
+  <section>
+    <h2>Навчимося:</h2>
+    <ul class="quests">
+      <li>знайти туалет у Нью-Йорку;</li>
+      <li>замовити вечерю для всієї родини;</li>
+      <li>пояснити інопланетянину, що таке голубці…</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>На уроках</h2>
+    <ul>
+      <li>читаємо книжки;</li>
+      <li>розігруємо сценки;</li>
+      <li>говоримо англійською з першого заняття.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Про мене</h2>
+    <!-- ФОТО: покладіть файл foto.png в ту саму папку, що й цей сайт -->
+    <div class="photo"><img src="foto.png" alt="Іра Яворська" onerror="this.parentNode.classList.add('empty');this.outerHTML='Тут буде фото'"></div>
+    <p>Я Іра Яворська — викладачка англійської та сценаристка, маю ступінь магістра і сертифікати з методики викладання англійської від Arizona State University та British Council.</p>
+  </section>
+
+  <section class="signup">
+    <h2>Записуйтеся на безкоштовний пробний урок:</h2>
+    <a class="phone" href="tel:+380983079985" aria-label="+380983079985"><span class="key">+38</span><span class="key">098</span><span class="key">307</span><span class="key">99</span><span class="key">85</span></a>
+    <div class="buttons">
+      <a class="btn" href="https://t.me/+380983079985" target="_blank" rel="noopener">Написати в Telegram</a>
+      <a class="btn" href="viber://chat?number=%2B380983079985">Написати у Viber</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>
